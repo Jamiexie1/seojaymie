@@ -1,0 +1,91 @@
+/*
+Theme Name: Jaymie Clone Static Theme
+Theme URI: https://jaymie.cc/
+Author: Codex
+Description: A static WordPress theme scaffolded to mimic jaymie.cc as a no-demo-data frontend.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.6
+Requires PHP: 7.4
+Text Domain: jaymie-clone
+*/
+
+:root {
+  --bg: #050505;
+  --card: #111318;
+  --text: #eef2ff;
+  --muted: #a6adc8;
+  --brand: #6ee7ff;
+  --brand-2: #a78bfa;
+  --line: rgba(255, 255, 255, 0.1);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: radial-gradient(1200px 600px at 80% -10%, rgba(167, 139, 250, 0.25), transparent),
+    radial-gradient(1000px 600px at -20% 10%, rgba(110, 231, 255, 0.2), transparent),
+    var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+.container { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(10px);
+  background: rgba(5, 5, 5, 0.75);
+  border-bottom: 1px solid var(--line);
+}
+.header-inner { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; }
+.brand { font-weight: 700; letter-spacing: 0.02em; }
+.nav { display: flex; gap: 20px; color: var(--muted); font-size: 14px; }
+.nav a:hover { color: var(--text); }
+
+.hero { padding: 96px 0 72px; }
+.eyebrow { color: var(--brand); font-size: 14px; text-transform: uppercase; letter-spacing: 0.1em; }
+.hero h1 { font-size: clamp(36px, 7vw, 72px); line-height: 1.08; margin: 12px 0 18px; }
+.hero p { max-width: 700px; color: var(--muted); font-size: clamp(16px, 2.4vw, 20px); }
+.hero-actions { display: flex; gap: 14px; margin-top: 28px; flex-wrap: wrap; }
+.btn {
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-weight: 600;
+}
+.btn-primary {
+  background: linear-gradient(90deg, var(--brand), var(--brand-2));
+  color: #050505;
+  border-color: transparent;
+}
+
+.section { padding: 72px 0; }
+.section-title { font-size: 30px; margin-bottom: 22px; }
+.grid { display: grid; gap: 18px; }
+.grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.card {
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
+  border-radius: 16px;
+  padding: 20px;
+}
+.card h3 { margin: 0 0 6px; }
+.card p { margin: 0; color: var(--muted); }
+
+.timeline { border-left: 2px solid var(--line); margin-left: 8px; padding-left: 24px; }
+.timeline-item { margin-bottom: 24px; }
+.timeline-item h4 { margin: 0 0 4px; }
+.timeline-item small { color: var(--muted); }
+
+.site-footer { padding: 26px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+
+@media (max-width: 900px) {
+  .grid-3 { grid-template-columns: 1fr; }
+  .nav { display: none; }
+}
