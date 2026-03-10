@@ -7,80 +7,50 @@
 
 get_header();
 ?>
-<main>
+<main id="top" class="home-main">
   <section class="hero">
-    <div class="container">
-      <div class="eyebrow">Creative Developer</div>
-      <h1>Build bold digital experiences with clean code and clear design.</h1>
-      <p>
-        This theme is intentionally static so the frontend stays complete immediately after activation,
-        without importing demo content. You can directly edit this template HTML for your second-phase customization.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#projects">View Projects</a>
-        <a class="btn" href="#contact">Get in Touch</a>
-      </div>
+    <div class="container hero-inner">
+      <h1>Hire Remote Full Stack PHP Developer | Laravel, WordPress &amp; Vue.js Expert</h1>
+      <p>Build scalable, secure, and high-performance web applications with a remote freelance developer you can trust.</p>
+      <a class="btn hero-btn" href="#contact">Contact Us ➡</a>
     </div>
   </section>
 
-  <section id="about" class="section">
-    <div class="container">
-      <h2 class="section-title">About</h2>
-      <div class="card">
+  <section id="about" class="about section">
+    <div class="container about-grid">
+      <div>
+        <p class="section-eyebrow">ABOUT US</p>
+        <h2>Hire a Remote Full Stack PHP Developer</h2>
+        <h3>More than 10 years of PHP experience</h3>
+        <div class="underline"></div>
         <p>
-          Hi, I'm Jaymie — focused on design systems, web interactions, and practical product engineering.
-          I collaborate with brands and teams to create performant, elegant web products.
+          We are a team of experienced freelance developers specializing in full stack PHP, Laravel, WordPress,
+          Vue.js, and Web3 solutions. With clients across the globe, we deliver scalable, secure, and high-performance
+          web applications tailored to your business needs.
         </p>
       </div>
+      <div class="about-visual" aria-hidden="true"></div>
     </div>
   </section>
 
-  <section id="projects" class="section">
+  <section id="service" class="section light-section">
     <div class="container">
-      <h2 class="section-title">Featured Projects</h2>
-      <div class="grid grid-3">
-        <article class="card">
-          <h3>Studio Website</h3>
-          <p>Modern visual identity and conversion-focused landing architecture.</p>
-        </article>
-        <article class="card">
-          <h3>SaaS Dashboard</h3>
-          <p>Data-heavy interface optimized for speed, readability, and scalability.</p>
-        </article>
-        <article class="card">
-          <h3>E-commerce Rebuild</h3>
-          <p>End-to-end redesign with improved checkout completion and SEO structure.</p>
-        </article>
-      </div>
+      <h2>Service</h2>
+      <p>Custom website development, plugin development, system integration, API engineering and long-term maintenance.</p>
     </div>
   </section>
 
-  <section id="experience" class="section">
+  <section id="news" class="section light-section">
     <div class="container">
-      <h2 class="section-title">Experience</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <h4>Senior Frontend Engineer · Independent</h4>
-          <small>2022 — Present</small>
-        </div>
-        <div class="timeline-item">
-          <h4>Product Engineer · Creative Tech Studio</h4>
-          <small>2019 — 2022</small>
-        </div>
-        <div class="timeline-item">
-          <h4>Web Developer · Digital Agency</h4>
-          <small>2016 — 2019</small>
-        </div>
-      </div>
+      <h2>News</h2>
+      <p>Latest case studies and engineering updates will be published here.</p>
     </div>
   </section>
 
-  <section id="contact" class="section">
+  <section id="contact" class="section light-section">
     <div class="container">
-      <h2 class="section-title">Contact</h2>
-      <div class="card">
-        <p>Email: hello@example.com</p>
-      </div>
+      <h2>Contact</h2>
+      <p>Email: hello@example.com</p>
     </div>
   </section>
 </main>
